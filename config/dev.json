@@ -1,0 +1,10 @@
+{
+  "environment": "dev",
+  "source_uri_template": "dbfs:/databricks-datasets/asa/airlines/{year}.csv",
+  "approved_processing_years": [],
+  "unresolved_decisions": {
+    "year_2003_status": "Confirm with the data owner whether 2003 is already processed before scheduling or loading it."
+  },
+  "target_objects": "TODO: Configure after the target catalog, schemas, and table names are approved.",
+  "credentials": "Use workspace identity and approved secret management; do not store credentials here."
+}

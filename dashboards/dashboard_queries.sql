@@ -1,0 +1,2 @@
+-- TODO: Add dashboard queries after metric definitions and Gold targets are
+-- approved. Do not assume catalog, schema, table, or column names.

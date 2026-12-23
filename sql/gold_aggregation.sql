@@ -1,0 +1,2 @@
+-- TODO: Implement approved Gold aggregation logic only after its metrics,
+-- grain, merge key, and target location have been confirmed.

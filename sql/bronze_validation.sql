@@ -1,0 +1,2 @@
+-- TODO: Define Bronze validations after confirming the source schema and target.
+-- Do not reference assumed catalog, schema, or table names.

@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Databricks local state and credentials
+.databricks/
+.databrickscfg
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+
+# Temporary and generated files
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+*.bak
+*.orig
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local development artifacts
+.venv/
+venv/
+env/
+build/
+dist/
+site-packages/

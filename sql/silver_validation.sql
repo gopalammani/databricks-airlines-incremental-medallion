@@ -1,0 +1,2 @@
+-- TODO: Define Silver quality and reconciliation checks after approving the
+-- Silver data contract. Do not reference assumed catalog/schema/table names.
